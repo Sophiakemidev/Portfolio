@@ -154,8 +154,8 @@ function setupTerminal() {
     },
     skills() {
       print("JavaScript  TypeScript  Java  C++  SQL");
-      print("React  Vite  Tailwind CSS  HTML  CSS");
-      print("Git  Figma  MySQL  Arduino IoT  ESP32");
+      print("Spring Boot  React  Vite  Tailwind CSS  HTML  CSS");
+      print("Git  PostgreSQL  MySQL  JUnit  Figma  Arduino IoT  ESP32");
     },
     contato() {
       print(`email: ${EMAIL}`);

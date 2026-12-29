@@ -1,5 +1,13 @@
 window.PROJECTS = [
   {
+    nome: "Banco Digital",
+    descricao:
+      "API REST que simula um banco: contas, saldo, extrato, depósitos, saques e transferências com prevenção de duplicidade e proteção contra operações simultâneas. Tem interface web e 39 testes. Dados fictícios.",
+    tags: ["Java", "Spring Boot", "PostgreSQL", "JUnit"],
+    imagem: "img/projetos/banco-digital.jpg",
+    github: "https://github.com/SophiaAkemi1/banco-digital",
+  },
+  {
     nome: "Visualizador de Algoritmos",
     descricao:
       "Animação passo a passo de algoritmos de ordenação e de busca de caminhos (BFS, DFS, Dijkstra e A*), com fila de prioridade própria e 38 testes.",
