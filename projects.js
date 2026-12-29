@@ -5,7 +5,7 @@ window.PROJECTS = [
       "API REST que simula um banco: contas, saldo, extrato, depósitos, saques e transferências com prevenção de duplicidade e proteção contra operações simultâneas. Tem interface web e 39 testes. Dados fictícios.",
     tags: ["Java", "Spring Boot", "PostgreSQL", "JUnit"],
     imagem: "img/projetos/banco-digital.jpg",
-    github: "https://github.com/SophiaAkemi1/banco-digital",
+    github: "https://github.com/Sophiakemidev/banco-digital",
   },
   {
     nome: "Visualizador de Algoritmos",
@@ -14,7 +14,7 @@ window.PROJECTS = [
     tags: ["TypeScript", "Algoritmos", "Canvas", "Vitest"],
     imagem: "img/projetos/visualizador.jpg",
     site: "https://visualizador-algoritmos.vercel.app",
-    github: "https://github.com/SophiaAkemi1/visualizador-algoritmos",
+    github: "https://github.com/Sophiakemidev/visualizador-algoritmos",
   },
   {
     nome: "Kanban API",
@@ -22,7 +22,7 @@ window.PROJECTS = [
       "API REST de tarefas em quadro Kanban, com login por JWT, SQLite, validação, arquitetura em camadas, testes automatizados e CI.",
     tags: ["Node.js", "TypeScript", "SQL", "JWT"],
     imagem: "img/projetos/kanban-api.jpg",
-    github: "https://github.com/SophiaAkemi1/kanban-api",
+    github: "https://github.com/Sophiakemidev/kanban-api",
   },
   {
     nome: "RoboTech",
@@ -31,7 +31,7 @@ window.PROJECTS = [
     tags: ["HTML", "CSS", "JavaScript"],
     imagem: "img/projetos/robotech.jpg",
     site: "https://robotech-edutec1.vercel.app/",
-    github: "https://github.com/SophiaAkemi1/Robotech-EDUTEC",
+    github: "https://github.com/Sophiakemidev/Robotech-EDUTEC",
   },
   {
     nome: "Doação Online",
@@ -40,7 +40,7 @@ window.PROJECTS = [
     tags: ["JavaScript", "API", "Banco de dados"],
     imagem: "img/projetos/doacao.jpg",
     site: "https://doacao-online.vercel.app",
-    github: "https://github.com/SophiaAkemi1/Doacao-Online",
+    github: "https://github.com/Sophiakemidev/Doacao-Online",
   },
   {
     nome: "Portal de Notícias",
@@ -49,7 +49,7 @@ window.PROJECTS = [
     tags: ["CSS", "UX", "Responsividade"],
     imagem: "img/projetos/noticias.jpg",
     site: "https://noticias-sophiaakemi21bti.vercel.app/",
-    github: "https://github.com/SophiaAkemi1/Projeto-Noticias",
+    github: "https://github.com/Sophiakemidev/Projeto-Noticias",
   },
   {
     nome: "QuickList",
@@ -58,6 +58,6 @@ window.PROJECTS = [
     tags: ["Front-end", "Produtividade"],
     imagem: "img/projetos/quicklist.jpg",
     site: "https://quicklist-sophiaakemi21bti.vercel.app/",
-    github: "https://github.com/SophiaAkemi1/quicklist",
+    github: "https://github.com/Sophiakemidev/quicklist",
   },
 ];
