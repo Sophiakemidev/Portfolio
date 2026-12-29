@@ -1,6 +1,6 @@
 const EMAIL = "sophiaakemi1@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/sophia-akemi-177208396/";
-const GITHUB = "https://github.com/sosoakemi";
+const GITHUB = "https://github.com/SophiaAkemi1";
 const projects = window.PROJECTS || [];
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
