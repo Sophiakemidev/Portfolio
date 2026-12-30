@@ -134,7 +134,7 @@ function setupTerminal() {
     },
     whoami() {
       print("Sophia Akemi, desenvolvedora web e back-end.");
-      print("São Paulo, Brasil. Programando desde 2022.", "dim");
+      print("Engenharia de Software na FIAP. Programando desde 2022.", "dim");
     },
     mindspeak() {
       print("MindSpeak: interface cérebro-computador");
@@ -153,7 +153,7 @@ function setupTerminal() {
       });
     },
     skills() {
-      print("JavaScript  TypeScript  Java  C++  SQL");
+      print("Java  Python  JavaScript  TypeScript  SQL  C++");
       print("Spring Boot  React  Vite  Tailwind CSS  HTML  CSS");
       print("Git  PostgreSQL  MySQL  JUnit  Figma  Arduino IoT  ESP32");
     },
