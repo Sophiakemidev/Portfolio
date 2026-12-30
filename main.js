@@ -155,7 +155,7 @@ function setupTerminal() {
     skills() {
       print("Java  Python  JavaScript  TypeScript  SQL  C++");
       print("Spring Boot  React  Vite  Tailwind CSS  HTML  CSS");
-      print("Git  PostgreSQL  MySQL  JUnit  Figma  Arduino IoT  ESP32");
+      print("Git  PostgreSQL  MySQL  SQLite  Pandas  JUnit  Power BI  Figma");
     },
     contato() {
       print(`email: ${EMAIL}`);

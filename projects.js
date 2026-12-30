@@ -8,6 +8,15 @@ window.PROJECTS = [
     github: "https://github.com/Sophiakemidev/banco-digital",
   },
   {
+    nome: "Dashboard Financeiro",
+    descricao:
+      "Pipeline que limpa extratos bagunçados, classifica as transações e calcula receitas, despesas e saldo mensal em SQL. Testes provam que o dashboard mostra os mesmos números do SQL. Dados fictícios.",
+    tags: ["Python", "Pandas", "SQL", "Power BI"],
+    imagem: "img/projetos/painel-financeiro.jpg",
+    site: "https://painel-financeiro-sophiaakemi.vercel.app",
+    github: "https://github.com/Sophiakemidev/dashboard-financeiro",
+  },
+  {
     nome: "Visualizador de Algoritmos",
     descricao:
       "Animação passo a passo de algoritmos de ordenação e de busca de caminhos (BFS, DFS, Dijkstra e A*), com fila de prioridade própria e 38 testes.",
