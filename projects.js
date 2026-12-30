@@ -45,8 +45,8 @@ window.PROJECTS = [
   {
     nome: "Doação Online",
     descricao:
-      "Trabalho de Banco de Dados: um formulário conectado a uma API, integrando back-end e banco para manipular e armazenar as informações.",
-    tags: ["JavaScript", "API", "Banco de dados"],
+      "Formulário de cadastro de doadores com validação, ligado a uma API própria em funções serverless que envia um e-mail de boas-vindas pelo Resend.",
+    tags: ["JavaScript", "Node.js", "API", "Serverless"],
     imagem: "img/projetos/doacao.jpg",
     site: "https://doacao-online.vercel.app",
     github: "https://github.com/Sophiakemidev/Doacao-Online",
